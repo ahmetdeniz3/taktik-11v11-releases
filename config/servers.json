@@ -2,7 +2,7 @@
   "protocol_version": 2,
   "latest_version": "3.0.0",
   "min_client_version": "3.0.0",
-  "master_ws_url": "wss://setup-missouri-whilst-explosion.trycloudflare.com",
+  "master_ws_url": "wss://eye-experienced-ruby-halifax.trycloudflare.com",
   "fallback_urls": [],
   "ice_servers": [
     {
@@ -19,5 +19,5 @@
     "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/download/v3.0.0/Taktik11v11-Win64.zip",
     "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/download/v3.0.0/Taktik11v11.apk"
   },
-  "updated_at": "2026-12-11T18:41:53.363Z"
+  "updated_at": "2026-12-11T20:09:30.519Z"
 }
