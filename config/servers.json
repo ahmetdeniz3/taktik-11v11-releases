@@ -2,10 +2,10 @@
   "protocol_version": 2,
   "latest_version": "3.0.0",
   "min_client_version": "3.0.0",
-  "master_ws_url": "wss://saskatchewan-fastest-enlarge-expensive.trycloudflare.com",
-  "fallback_urls": [
-    "wss://paradise-barry-spokesman-agreement.trycloudflare.com"
+  "master_ws_url": [
+    "wss://strict-discovered-wishlist-graduation.trycloudflare.com"
   ],
+  "fallback_urls": [],
   "ice_servers": [
     {
       "urls": [
@@ -21,9 +21,5 @@
     "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/download/v3.0.0/Taktik11v11-Win64.zip",
     "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/download/v3.0.0/Taktik11v11.apk"
   },
-  "updated_at": "2026-12-11T21:07:05.104Z",
-  "master_ws_urls": [
-    "wss://saskatchewan-fastest-enlarge-expensive.trycloudflare.com",
-    "wss://paradise-barry-spokesman-agreement.trycloudflare.com"
-  ]
+  "updated_at": "2026-12-11T21:12:11.670Z"
 }
