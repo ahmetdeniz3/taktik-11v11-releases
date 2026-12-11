@@ -2,7 +2,7 @@
   "protocol_version": 2,
   "latest_version": "2.0.2",
   "min_client_version": "2.0.0",
-  "master_ws_url": "wss://ranks-parliamentary-centuries-feels.trycloudflare.com",
+  "master_ws_url": "wss://keeps-exterior-elite-tariff.trycloudflare.com",
   "fallback_urls": [],
   "ice_servers": [
     {
@@ -19,5 +19,5 @@
     "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/download/v2.0.2/Taktik11v11-Win64.zip",
     "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/download/v2.0.2/Taktik11v11.apk"
   },
-  "updated_at": "2026-12-10T20:28:24Z"
+  "updated_at": "2026-12-11T15:56:07.534Z"
 }
