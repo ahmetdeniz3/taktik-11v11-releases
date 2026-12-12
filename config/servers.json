@@ -2,8 +2,10 @@
   "protocol_version": 2,
   "latest_version": "3.0.0",
   "min_client_version": "3.0.0",
-  "master_ws_url": "wss://illustration-broken-craps-fields.trycloudflare.com",
-  "fallback_urls": [],
+  "master_ws_url": "wss://urgent-burns-fan-regards.trycloudflare.com",
+  "fallback_urls": [
+    "wss://illustration-broken-craps-fields.trycloudflare.com"
+  ],
   "ice_servers": [
     {
       "urls": [
@@ -19,8 +21,9 @@
     "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/download/v3.0.0/Taktik11v11-Win64.zip",
     "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/download/v3.0.0/Taktik11v11.apk"
   },
-  "updated_at": "2026-12-12T13:41:45.261Z",
+  "updated_at": "2026-12-12T13:41:48.804Z",
   "master_ws_urls": [
+    "wss://urgent-burns-fan-regards.trycloudflare.com",
     "wss://illustration-broken-craps-fields.trycloudflare.com"
   ]
 }
