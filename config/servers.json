@@ -1,6 +1,6 @@
 {
   "protocol_version": 2,
-  "latest_version": "3.2.1",
+  "latest_version": "3.2.2",
   "min_client_version": "3.0.0",
   "master_ws_url": [
     "wss://shapes-eos-runtime-tabs.trycloudflare.com",
@@ -24,9 +24,9 @@
     "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Win64.zip",
     "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11.apk"
   },
-  "updated_at": "2026-12-13T15:33:33Z",
+  "updated_at": "2026-12-13T16:48:18Z",
   "download_sha256": {
-    "windows": "a9e43ad23077c9a632d00620124319338c8bad4aab2e01e4fffd675a95bc7044",
-    "android": "b26e0904dd0c0a82637619df156e39adfafbeee28f733bca736988b84a747908"
+    "windows": "f40b21c6166c91c4341ce96e83d32cebdf8dbe9bb45690b103b34343b7a4015b",
+    "android": "5e8fbf57291b51da92c35c8bd971f4384b8cca75cca7570c297b4606db4a0f88"
   }
 }
