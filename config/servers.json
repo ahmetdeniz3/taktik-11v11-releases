@@ -1,6 +1,6 @@
 {
   "protocol_version": 2,
-  "latest_version": "3.1.0",
+  "latest_version": "3.2.0",
   "min_client_version": "3.0.0",
   "master_ws_url": [
     "wss://ace-penny-oils-postings.trycloudflare.com",
@@ -24,5 +24,9 @@
     "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Win64.zip",
     "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11.apk"
   },
-  "updated_at": "2026-12-13T12:49:17.967Z"
+  "updated_at": "2026-12-13T13:03:35Z",
+  "download_sha256": {
+    "windows": "d4d4b84f2ef635db6ae3a5ef66912e00bd3465297ee7d2dae1fe332b3f9a4053",
+    "android": "4b1458ff5976fd1fa037c79a29cd339a4109a8b96b0b2bf5928821588395b91b"
+  }
 }
