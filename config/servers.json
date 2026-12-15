@@ -31,7 +31,7 @@
   },
   "patch": {
     "version": "3.2.8",
-    "min_binary_version": "3.2.7",
+    "min_binary_version": "3.2.8",
     "engine_version": "4.7.2",
     "urls": {
       "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Win64.pck",
