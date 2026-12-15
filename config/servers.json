@@ -3,12 +3,9 @@
   "latest_version": "3.2.9",
   "min_client_version": "3.2.8",
   "master_ws_url": [
-    "wss://resistant-binary-perfume-geological.trycloudflare.com",
-    "wss://scenario-historical-packed-hosting.trycloudflare.com"
+    "wss://upgrades-vegetation-reveals-hansen.trycloudflare.com"
   ],
-  "fallback_urls": [
-    "wss://scenario-historical-packed-hosting.trycloudflare.com"
-  ],
+  "fallback_urls": [],
   "ice_servers": [
     {
       "urls": [
@@ -24,7 +21,7 @@
     "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Win64.zip",
     "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11.apk"
   },
-  "updated_at": "2026-12-15T18:10:11.448052Z",
+  "updated_at": "2026-12-15T18:13:26.313746Z",
   "download_sha256": {
     "windows": "112e141a8facf9fa6bb6fd847b3a809ec393dbcd9ac9112ff42b419da7fc4a1b",
     "android": "e71d2700ce8a9c2790d3fba78501920be3310975217e950c799e6e04621a3421"
