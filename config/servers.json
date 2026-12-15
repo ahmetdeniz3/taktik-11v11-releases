@@ -24,9 +24,9 @@
     "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Win64.zip",
     "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11.apk"
   },
-  "updated_at": "2026-12-15T13:01:51.999Z",
+  "updated_at": "2026-12-15T14:15:52Z",
   "download_sha256": {
-    "windows": "30a4def489cfa89d9b4388adba49f3aefe63c53368c5f567e436324d5dd889e8",
-    "android": "dd1ed8d7aaad2a4ec4a035bab29f45dd3537f9d48da3327b46a26b3936b0b15b"
+    "windows": "7b101dc9761420d28a874e817df642155a93f0f7cae8ad1c7f29507eaf8e6eff",
+    "android": "f955d8c9c5e22297bd9cf4434673c27033855ded0003bd9de74275578e3e7fe5"
   }
 }
