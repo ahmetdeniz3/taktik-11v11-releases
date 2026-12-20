@@ -1,6 +1,6 @@
 {
   "protocol_version": 2,
-  "latest_version": "3.2.12",
+  "latest_version": "3.2.13",
   "min_client_version": "3.2.8",
   "master_ws_url": [
     "wss://present-surround-therapy-steel.trycloudflare.com",
@@ -24,13 +24,13 @@
     "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Win64.zip",
     "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11.apk"
   },
-  "updated_at": "2026-12-19T20:20:31Z",
+  "updated_at": "2026-12-20T19:34:37Z",
   "download_sha256": {
-    "windows": "31fd7508b1dfd99cc5ed13bc4633ac9e0666b1ab0062a1a4cb04b74149efd084",
-    "android": "d9d8cd2810f06f1cf4df666ee58f4a07105e4db245a64773c160714f7e6d41b5"
+    "windows": "efc7dd10026489f3a3a70ef6c80ba78b6b35ade60d55a1c73463210496aa95d1",
+    "android": "76117c299268ada1250d966bb3c27b3ea3005b55341c8a82b7b8edca364e33e9"
   },
   "patch": {
-    "version": "3.2.12",
+    "version": "3.2.13",
     "min_binary_version": "3.2.8",
     "engine_version": "4.7.2",
     "urls": {
@@ -38,12 +38,12 @@
       "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Android.pck"
     },
     "sha256": {
-      "windows": "6d10ea78b1abca8f23ccb2a9ca47db1673fff1b2fb9bdaf4b0604764a2b713b0",
-      "android": "3c53f41d665fa31f390fc4a91a2dc6a9f3497dff72152af379e3dd8e8b11f96c"
+      "windows": "08cb96c1ccdcdf8c00b1031a29ee2ea9bffea50badf569597c0dce41f47f124f",
+      "android": "bbaa26f96aedb706a43f056c1a628a5c2ac7d772aaa74835bbc03b6ff1c32db6"
     },
     "size_bytes": {
-      "windows": 2194980,
-      "android": 2194980
+      "windows": 2289776,
+      "android": 2289776
     }
   }
 }
