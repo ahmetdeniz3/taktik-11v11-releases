@@ -1,49 +1,49 @@
 {
-  "protocol_version": 2,
-  "latest_version": "3.2.17",
-  "min_client_version": "3.2.8",
-  "master_ws_url": [
-    "wss://present-surround-therapy-steel.trycloudflare.com",
-    "wss://hung-emphasis-butterfly-satisfaction.trycloudflare.com"
-  ],
-  "fallback_urls": [
-    "wss://hung-emphasis-butterfly-satisfaction.trycloudflare.com"
-  ],
-  "ice_servers": [
-    {
-      "urls": [
-        "stun:stun.l.google.com:19302",
-        "stun:stun1.l.google.com:19302"
-      ]
-    }
-  ],
-  "maintenance": false,
-  "maintenance_message": "",
-  "announcement": "",
-  "download_urls": {
-    "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Win64.zip",
-    "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11.apk"
-  },
-  "updated_at": "2026-12-21T11:01:45Z",
-  "download_sha256": {
-    "windows": "e8f3db29f828f794196e64875bc75c2440df415411f7942acbae16dd873d5613",
-    "android": "6e0f9980599e20b40cbda1ca7513ab1b179aafe55723025223194c0f4527d1c4"
-  },
-  "patch": {
-    "version": "3.2.17",
-    "min_binary_version": "3.2.8",
-    "engine_version": "4.7.2",
-    "urls": {
-      "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Win64.pck",
-      "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Android.pck"
-    },
-    "sha256": {
-      "windows": "b354c475475d829b0aa44acd2c20446d0489c283fdbf97ed3bf86169bfbdaffd",
-      "android": "08508d8514f5cb8aa1ded769a984f0d13a425d34dfbbfa8dd08971842ec00f1c"
-    },
-    "size_bytes": {
-      "windows": 2341872,
-      "android": 2341872
-    }
-  }
+    "protocol_version":  2,
+    "latest_version":  "3.2.17",
+    "min_client_version":  "3.2.8",
+    "master_ws_url":  [
+                          "wss://present-surround-therapy-steel.trycloudflare.com",
+                          "wss://hung-emphasis-butterfly-satisfaction.trycloudflare.com"
+                      ],
+    "fallback_urls":  [
+                          "wss://hung-emphasis-butterfly-satisfaction.trycloudflare.com"
+                      ],
+    "ice_servers":  [
+                        {
+                            "urls":  [
+                                         "stun:stun.l.google.com:19302",
+                                         "stun:stun1.l.google.com:19302"
+                                     ]
+                        }
+                    ],
+    "maintenance":  false,
+    "maintenance_message":  "",
+    "announcement":  "",
+    "download_urls":  {
+                          "windows":  "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Win64.zip",
+                          "android":  "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11.apk"
+                      },
+    "updated_at":  "2026-12-21T11:15:53Z",
+    "download_sha256":  {
+                            "windows":  "e8f3db29f828f794196e64875bc75c2440df415411f7942acbae16dd873d5613",
+                            "android":  "6e0f9980599e20b40cbda1ca7513ab1b179aafe55723025223194c0f4527d1c4"
+                        },
+    "patch":  {
+                  "version":  "3.2.17",
+                  "min_binary_version":  "3.2.17",
+                  "engine_version":  "4.7.2",
+                  "urls":  {
+                               "windows":  "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Win64.pck",
+                               "android":  "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Android.pck"
+                           },
+                  "sha256":  {
+                                 "windows":  "b354c475475d829b0aa44acd2c20446d0489c283fdbf97ed3bf86169bfbdaffd",
+                                 "android":  "08508d8514f5cb8aa1ded769a984f0d13a425d34dfbbfa8dd08971842ec00f1c"
+                             },
+                  "size_bytes":  {
+                                     "windows":  2341872,
+                                     "android":  2341872
+                                 }
+              }
 }
