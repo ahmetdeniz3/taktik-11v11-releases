@@ -30,7 +30,7 @@
     "android": "ecaad70c1f3e33583345a606a96f4a9d153ab098810cdcce7f6d01767a606650"
   },
   "patch": {
-    "version": "4.0.5",
+    "version": "4.0.3",
     "min_binary_version": "3.2.22",
     "engine_version": "4.7.2",
     "urls": {
