@@ -3,12 +3,9 @@
   "latest_version": "4.0.7",
   "min_client_version": "3.2.8",
   "master_ws_url": [
-    "wss://yoga-extension-lime-shot.trycloudflare.com",
-    "wss://skills-nevada-industrial-cabin.trycloudflare.com"
+    "wss://craps-gradually-donate-executives.trycloudflare.com"
   ],
-  "fallback_urls": [
-    "wss://skills-nevada-industrial-cabin.trycloudflare.com"
-  ],
+  "fallback_urls": [],
   "ice_servers": [
     {
       "urls": [
@@ -24,7 +21,7 @@
     "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Win64.zip",
     "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11.apk"
   },
-  "updated_at": "2026-12-26T13:31:54.726653Z",
+  "updated_at": "2026-12-26T13:39:32.216241Z",
   "download_sha256": {
     "windows": "dc0a1c7c38790ce6dc2f595e876e9837e05e16a70b76a0f78acfdeff769e95f3",
     "android": "1baf48bd4abe07c002735a78880c6b0fe0f49884368184edf8a0ee638d3d931b"
