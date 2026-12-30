@@ -1,6 +1,6 @@
 {
   "protocol_version": 2,
-  "latest_version": "4.4.0",
+  "latest_version": "4.4.1",
   "min_client_version": "3.2.8",
   "master_ws_url": [
     "wss://harry-xml-ref-cyber.trycloudflare.com",
@@ -25,15 +25,15 @@
     "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11.apk",
     "linux": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Linux64.AppImage"
   },
-  "updated_at": "2026-12-30T21:20:29Z",
+  "updated_at": "2026-12-30T22:28:25Z",
   "download_sha256": {
-    "windows": "74a556e652a44f62923dfb68cf301689c4d1e0387f5790e7ff27226857f34a26",
-    "linux": "658b83257964b72054de50e03764c80fe94bc71914a9f24d44e5e1bb694138fd",
-    "android": "f4c5fd5ec0581fe16830dad7329183627f1a66a4d5a11b8e67fee19b3a5bcf27"
+    "windows": "c6dfd92d239d23bcb07351ac34d8c8f7a5fc61f21c3a4185532cd84954ad3b91",
+    "linux": "ffe6d18c4f790db104a32f097b293d3f3362a18f83ea593ee80d3743ff503c45",
+    "android": "d05cf99bbb1185e2be8908c09152c00aab66be869c3f193961e89af34bdd3d4e"
   },
   "patch": {
-    "version": "4.4.0",
-    "min_binary_version": "4.2.0",
+    "version": "4.4.1",
+    "min_binary_version": "4.4.1",
     "engine_version": "4.7.2",
     "urls": {
       "windows": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Win64.pck",
@@ -41,14 +41,14 @@
       "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Android.pck"
     },
     "sha256": {
-      "windows": "ac9b4c212d3c840976423680f4a787e5bba8fc0900b83ce5766731bee767e924",
-      "linux": "093cb6313e7f3fe15720cdcb609396c7a3507f9af57a6bd5086cbdca63e50be7",
-      "android": "819ee80509284f8df94bf5a4623494bc0504330da91079448510c63c01c044ca"
+      "windows": "720542429593207fdd0ffe8725632e38a7c9f38cde6c6a2dd97ac8e91811cce4",
+      "linux": "bb577bf45707a4961f111242f3ba8dbd4cd5dcc73fa7b8a43e7867a2fc92bca7",
+      "android": "744e5686ca60c8ce1d3da2e2c72d355d5b7c0a78c117c36a0bc9a953b5b9f0d6"
     },
     "size_bytes": {
-      "windows": 15145388,
-      "linux": 15145388,
-      "android": 15145388
+      "windows": 16362332,
+      "linux": 16362332,
+      "android": 16362332
     }
   }
 }
