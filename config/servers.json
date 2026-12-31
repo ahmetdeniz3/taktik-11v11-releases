@@ -1,6 +1,6 @@
 {
   "protocol_version": 2,
-  "latest_version": "4.6.0",
+  "latest_version": "4.6.1",
   "min_client_version": "3.2.8",
   "master_ws_url": [
     "wss://harry-xml-ref-cyber.trycloudflare.com",
@@ -25,14 +25,14 @@
     "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11.apk",
     "linux": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Linux64.AppImage"
   },
-  "updated_at": "2026-12-31T19:35:40Z",
+  "updated_at": "2026-12-31T20:07:56Z",
   "download_sha256": {
-    "windows": "7e366c4865700f5088125bd1b7f720fa7979c998d3ae5ea83f3ba155cc99fe8d",
-    "linux": "612daf7675faa29acb3c6bad02bddec716eecdde137259ef4911681139a619e4",
-    "android": "2c57c1b39e215897227301ac8a7e2d95df6b244d70c92797e7428439b239468e"
+    "windows": "0609206381534a6fc7205860a995338aa5153003da0c276f73545af4ab2a27dc",
+    "linux": "2ab8a9c410d392c94622d7a93632f47ab30a68a3ced649d522b2793b3ffbbf68",
+    "android": "14426fb30263599e7098ce224ff94b4e639ad2f24e2f0185e54435bfbf28dec1"
   },
   "patch": {
-    "version": "4.6.0",
+    "version": "4.6.1",
     "min_binary_version": "4.5.0",
     "engine_version": "4.7.2",
     "urls": {
@@ -41,14 +41,14 @@
       "android": "https://github.com/ahmetdeniz3/taktik-11v11-releases/releases/latest/download/Taktik11v11-Android.pck"
     },
     "sha256": {
-      "windows": "c4092b612fef211aeefede384dd7549bd6bafba54a31e933b0cfc7cc135f3455",
-      "linux": "466a88bac365172cf5272a25e64d793c1259edea1b922b876d781c80f06ce5f1",
-      "android": "7d8315c9dd7ab1b4c34eefbe22ffe500346a186e850b1dd7d2d548c20a740636"
+      "windows": "557a11a41765971c65b15bf248b58aa1ff389bc223b0c6b3350d41b99c7bb10b",
+      "linux": "21f0f146930e04401f8240567ef8b0729a30680ebd7732eb6edef120ab565fe4",
+      "android": "b1cb337e75b0237c50138d786a2cdbe757c89369be6eb4bf98abc0f91cfe2c17"
     },
     "size_bytes": {
-      "windows": 17113584,
-      "linux": 17113584,
-      "android": 17113584
+      "windows": 17121248,
+      "linux": 17121248,
+      "android": 17121248
     }
   }
 }
